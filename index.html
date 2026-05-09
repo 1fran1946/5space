@@ -1,0 +1,60 @@
+<!DOCTYPE html>
+<html lang="ru">
+<!--  спецификация 5 спэйс -->
+<head>
+  <meta charset="UTF-8">
+  <meta http-equiv="X-UA-Compatible" content="IE=edge">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <link rel="icon" type="image/x-icon" href=
+"data:image/gif;base64,R0lGODlhEAAQAMQAAPr/////AP8A/5CXAP/rtoCAADqttmaXAACAADrC2wCXZrbCZpCtOpDW27br2zqAAAD//wCAOtvCZgCAgP/WZgCAZgCXkNvCOrb//2bW/wCttpDr/wAAAAAAAAAAAAAAACH/C05FVFNDQVBFMi4wAwEAAAAh+QQEewABACwAAAAAEAAQAAAFXCAQjEVpThM0CuM4IHBcYW09JHWe3yPg/z4bDkgU9ojB1sDAgEUMqp5N0VBBBpZoQKQbXTMtZDJw0YTF3IvljGypu92BeWfIUSIbHeGgcIwkDzgtLC0LDzBUNQAhADs=">
+
+  <title>5-пробелов</title>
+  <style>
+/*
+^(.*\s{5})$ кончающиеся. уничтожить     
+Меню->Правка->Операции со строками->Удалить пустые строки
+бойся строк из табов!
+кроссбраузер https://autoprefixer.github.io/ru/
+💪✂
+*/
+  *:not(hr), *::after, *::before {
+  box-sizing: border-box;
+  margin:0;
+  padding:0;
+  border:0;
+  user-select:none;
+  
+  }
+  ul {list-style-type: none}
+body {
+	padding:44px;
+	}  
+
+.bodyaf::after{
+	content:attr(data-x);
+	font-size: 30px;
+	color: white;
+	position: absolute;
+	top: 9px;
+	left: 50%;
+	font-family:monospace;
+	white-space: pre; /* Сохраняет пробелы */
+	transform: translate(-50%, 0);
+	pointer-events: none;/* В этом случае клики будут проходить сквозь него на родителя.*/
+	}
+div {
+	margin: auto;
+	max-width: 390px;
+	text-indent: 30px;	
+	}
+@media screen and (max-width: 320px) {/*на мобил полосу прокрутки убрать */
+::-webkit-scrollbar {width: 0}
+}
+  </style>
+</head>
+<body>
+<div>
+Идея: В конце ненужных строк помещать метку в виде пяти пробелов. На браузере пробелы схлопываются и движок их не отображает. На пост-обработке легкими движениями ненужные строки удаляются ✂, они были вспомогательными линиями на чертеже. В моменте это упростит и повысит 💪 разработки.
+</div>
+</body>
+</html>
